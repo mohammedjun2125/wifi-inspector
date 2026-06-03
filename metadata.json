@@ -1,0 +1,6 @@
+{
+  "name": "WiFi Inspector Pro",
+  "description": "Premium network utility to analyze Wi-Fi networks, run speed tests, view channel congestion, and optimize signal quality.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
